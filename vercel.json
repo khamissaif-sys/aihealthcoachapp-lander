@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "https://aihealthcoachapp.com/:path*",
+      "destination": "https://www.aihealthcoachapp.com/:path*",
+      "permanent": true
+    }
+  ]
+}
